@@ -95,6 +95,7 @@ Start free at [luzia.dev](https://luzia.dev). No credit card required.
 - [Documentation](https://luzia.dev/docs) &mdash; API reference, guides, and examples
 - [Official SDK](https://github.com/luziadev/sdk) &mdash; TypeScript SDK with full type safety
 - [Official MCP](https://github.com/luziadev/mcp-server) &mdash; MCP Server for Claude Code integration
+- [Official MCP](https://github.com/luziadev/skill) &mdash; Official Claude Code Skill
 - [Status](https://luzia.dev) &mdash; Uptime and exchange availability
 - [Contact](mailto:hello@luzia.dev) &mdash; Questions, partnerships, enterprise plans
 
